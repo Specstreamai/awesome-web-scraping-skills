@@ -7,9 +7,9 @@ Browser automation framework · [https://playwright.dev](https://playwright.dev)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [playwright-cli](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) | Browser Automation | 15.5K | 230.9K | 85.3 |
+| [playwright-cli](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) | Browser Automation | 15.5K | 231.6K | 85.2 |
 
-- [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) - Drive a browser with Playwright CLI commands for navigation, forms, screenshots and data extraction.<br><sub>⭐ 15.5K · ⬇ 230.9K · 🆓 Free · `Browser` · `JS`</sub>
+- [**playwright-cli**](https://github.com/microsoft/playwright-cli/tree/main/skills/playwright-cli) - Drive a browser with Playwright CLI commands for navigation, forms, screenshots and data extraction.<br><sub>⭐ 15.5K · ⬇ 231.6K · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install</summary>
 

@@ -87,6 +87,7 @@ def render_readme(skills, vendors, categories, caps, picks, stats):
     w = L.append
     w(GENERATED)
     w('<div align="center">\n')
+    w('<img src="assets/banner.png" alt="Awesome Web Scraping Skills: a community-curated list of Agent Skills that teach your AI coding agent to scrape the web" width="100%">\n')
     w("# Awesome Web Scraping Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n")
     w("**A curated, auto-ranked list of [Agent Skills](https://agentskills.io) that teach Claude Code, Cursor, Codex and other AI agents to scrape the web.**\n")
     badges = [

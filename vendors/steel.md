@@ -7,7 +7,7 @@ Cloud browsers · [https://steel.dev](https://steel.dev)
 
 | Skill | Category | ⭐ Stars | ⬇ Installs | Score |
 |---|---|---:|---:|---:|
-| [steel-browser, steel-developer and more](https://github.com/steel-dev/skills) | Browser Automation | 5 | 939 | 37.3 |
+| [steel-browser, steel-developer and more](https://github.com/steel-dev/skills) | Browser Automation | 5 | 939 | 37.2 |
 
 - [**steel-browser, steel-developer and more**](https://github.com/steel-dev/skills) - Live cloud browser sessions for scraping, clicking, filling forms, screenshots and PDFs, plus build and debugging skills.<br><sub>⭐ 5 · ⬇ 939 · 🔑 API key · `Browser` · `JS`</sub>
 

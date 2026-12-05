@@ -7,11 +7,11 @@ Hosted APIs that fetch pages for you and deal with blocks, CAPTCHAs and JavaScri
 
 ## Official
 
-- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) by [Firecrawl](https://firecrawl.dev) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 709 (+7 this week) · ⬇ 85K · 🔑 API key · `JS` · `Markdown`</sub>
+- [**firecrawl-scrape**](https://github.com/firecrawl/cli/tree/main/skills/firecrawl-scrape) by [Firecrawl](https://firecrawl.dev) - Turn any URL, including JavaScript-rendered pages, into clean markdown.<br><sub>⭐ 709 (+6 this week) · ⬇ 85K · 🔑 API key · `JS` · `Markdown`</sub>
 - [**scrape**](https://github.com/brightdata/skills/tree/main/skills/scrape) by [Bright Data](https://brightdata.com) - Scrape structured records (profiles, products, reviews, listings) from any site through the Web Scraper API, including building new scrapers in Scraper Studio.<br><sub>⭐ 272 · ⬇ 11.3K · 🔑 API key · `JSON` · `Anti-bot` · `Crawl`</sub>
 - [**just-scrape**](https://github.com/scrapegraphai/just-scrape/tree/main/skills/just-scrape) by [ScrapeGraphAI](https://scrapegraphai.com) - Search, scrape, crawl, extract structured data and monitor pages through the ScrapeGraph AI CLI.<br><sub>⭐ 78 (+2 this week) · ⬇ 245K · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `JSON` · `Search`</sub>
 - [**fetch**](https://github.com/brightdata/skills/tree/main/skills/fetch) by [Bright Data](https://brightdata.com) - Fetch one URL as markdown, HTML or a screenshot through Web Unlocker, including pages that answer a plain request with a 403, CAPTCHA or empty body.<br><sub>⭐ 272 · ⬇ 361 · 🔑 API key · `Anti-bot` · `JS` · `Markdown`</sub>
-- [**xcrawl-scrape, xcrawl-crawl**](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) by [XCrawl](https://github.com/xcrawl-api) - Fetch single URLs with JSON extraction, or crawl whole sites with asynchronous status polling.<br><sub>⭐ 446 · ⬇ 244 · 🔑 API key · `Crawl` · `JSON`</sub>
+- [**xcrawl-scrape, xcrawl-crawl**](https://github.com/xcrawl-api/xcrawl-skills/tree/main/skills) by [XCrawl](https://github.com/xcrawl-api) - Fetch single URLs with JSON extraction, or crawl whole sites with asynchronous status polling.<br><sub>⭐ 446 (+1 this week) · ⬇ 244 · 🔑 API key · `Crawl` · `JSON`</sub>
 - [**scrapfly-scraper**](https://github.com/scrapfly/skills/tree/main/skills/scrapfly-scraper) by [Scrapfly](https://scrapfly.io) - Scrape pages through the Scrapfly Python SDK with proxy rotation, anti-bot bypass and JS rendering.<br><sub>⭐ 5 · ⬇ 376 · 🔑 API key · `Anti-bot` · `JS` · `Proxies`</sub>
 - [**scraperapi-* (18 skills)**](https://github.com/scraperapi/scraperapi-skills/tree/main/plugin/skills) by [ScraperAPI](https://www.scraperapi.com) - Claude Code plugin with 18 skills and a hosted MCP server, covering onboarding, SDKs, crawling, scraper building, SERP data and price monitoring.<br><sub>⭐ 11 (+1 this week) · ⬇ 136 · 🔑 API key · `Anti-bot` · `Crawl` · `Search` · `SDK`</sub>
 - [**Web Scraper API skills**](https://github.com/oxylabs/web-api-skills/tree/main/skills) by [Oxylabs](https://oxylabs.io) - Skills for the Oxylabs Web Scraper API, wired to its MCP server when installed as a Claude Code plugin.<br><sub>⭐ 16 (+1 this week) · 🔑 API key · `Anti-bot` · `JSON`</sub>
@@ -41,7 +41,7 @@ see https://docs.olostep.com/integrations/clawhub
 
 ## Community
 
-- [**firecrawl-automation, scrapingbee-automation, zenrows-automation**](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) by [@ComposioHQ](https://github.com/ComposioHQ) - Thin wrappers that call scraping APIs through Composio's Rube MCP server.<br><sub>⭐ 81K† (+509 this week) · 🔑 API key · `Anti-bot`</sub>
+- [**firecrawl-automation, scrapingbee-automation, zenrows-automation**](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/composio-skills) by [@ComposioHQ](https://github.com/ComposioHQ) - Thin wrappers that call scraping APIs through Composio's Rube MCP server.<br><sub>⭐ 81K† (+456 this week) · 🔑 API key · `Anti-bot`</sub>
 
 <details><summary>Install</summary>
 
